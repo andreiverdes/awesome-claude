@@ -92,4 +92,4 @@ Evidence: experts still spot contrast frames and triplets after paraphrase (ai-w
 
 Evidence: sycophancy is trained in by preference data (ai-writing F7); a shipped model was rolled back for flattery (ai-writing F8).
 
-Full protocol: https://github.com/andreiverdes/crisp/blob/main/CRISP.md
+Full protocol: https://github.com/horizon-loop/crisp/blob/main/CRISP.md

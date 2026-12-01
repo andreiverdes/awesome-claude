@@ -249,4 +249,4 @@ Words: 176 → 68 (−61%). Removed: announcement, vague qualifiers, summary, cl
 
 Words: 177 → 89 (−50%). Removed: greeting, motivation, "be thorough" boilerplate, thanks.
 
-Full protocol: https://github.com/andreiverdes/crisp/blob/main/CRISP.md
+Full protocol: https://github.com/horizon-loop/crisp/blob/main/CRISP.md
