@@ -4,8 +4,8 @@ description: CRISP writing protocol (Concise · Relevant · Intuitive · Simple 
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/horizon-loop/crisp/main/web/hero-dark-946998b3.svg">
-  <img alt="CRISP: say the useful thing once, as clearly as possible, then stop." src="https://raw.githubusercontent.com/horizon-loop/crisp/main/web/hero-light-fa59e20d.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/horizon-loop/crisp/main/web/hero-dark-659e71bb.svg">
+  <img alt="CRISP: say the useful thing once, as clearly as possible, then stop." src="https://raw.githubusercontent.com/horizon-loop/crisp/main/web/hero-light-838b3dcb.svg" width="100%">
 </picture>
 
 # CRISP
